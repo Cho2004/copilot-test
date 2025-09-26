@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文化大學首頁</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>中國文化大學</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">關於我們</a></li>
+                <li><a href="#departments">學院介紹</a></li>
+                <li><a href="#contact">聯絡我們</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="about">
+            <h2>關於文化大學</h2>
+            <p>中國文化大學創立於1962年，是台灣著名的綜合大學之一，擁有多元的學術領域與美麗的校園環境。</p>
+        </section>
+        <section id="departments">
+            <h2>學院介紹</h2>
+            <ul>
+                <li>文學院</li>
+                <li>理學院</li>
+                <li>法學院</li>
+                <li>商學院</li>
+                <li>藝術學院</li>
+            </ul>
+        </section>
+        <section id="contact">
+            <h2>聯絡我們</h2>
+            <form id="contactForm">
+                <label for="name">姓名：</label>
+                <input type="text" id="name" name="name" required>
+                <label for="email">電子郵件：</label>
+                <input type="email" id="email" name="email" required>
+                <label for="message">訊息：</label>
+                <textarea id="message" name="message" required></textarea>
+                <button type="submit">送出</button>
+            </form>
+            <div id="formMessage"></div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 中國文化大學. 版權所有.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
